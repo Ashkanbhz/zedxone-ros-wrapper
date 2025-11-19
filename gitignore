@@ -1,0 +1,33 @@
+# ROS Build files
+build/
+devel/
+*.pyc
+*.pyo
+
+# Compiled Object files
+*.o
+*.so
+*.a
+
+# Backup files
+*.old
+*.bak
+*~
+*.swp
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+.directory
+
+# ROS bag files (optional - remove if you want to commit bags)
+*.bag
+
+# Generated files
+cmake-build-*/
+CMakeFiles/

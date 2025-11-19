@@ -1,0 +1,31 @@
+# ZED X One GS Configuration File
+
+# General settings
+general:
+  camera_name: "zedxone"           # Name used in ROS topics
+  camera_model: "GS"               # Options: "GS" or "4K"
+  camera_index: 0                  # Camera ID (0 for first camera)
+  pub_frame_rate: 60.0             # How fast to publish images (Hz)
+
+# Camera resolution and capture settings
+camera:
+  resolution: "HD1200"             # 1920x1200 for ZED X One GS
+  fps: 60                          # Camera capture frame rate
+
+# Image settings
+image:
+  auto_exposure: true              # Let camera adjust exposure automatically
+  exposure_time: 10000             # Microseconds (only if auto_exposure is false)
+  gain: 50                         # Camera gain 0-100 (only if auto_exposure is false)
+  auto_whitebalance: true          # Let camera adjust white balance automatically
+  whitebalance_temperature: 4600   # Kelvin (only if auto_whitebalance is false)
+
+# What to publish
+publish:
+  image_raw: true                  # Publish raw images
+  camera_info: true                # Publish camera calibration info
+
+# ROS frame IDs (for TF tree)
+frame_id:
+  camera: "zedxone_camera_link"    # Camera frame name
+  optical: "zedxone_optical_frame" # Optical frame name (standard for cameras)

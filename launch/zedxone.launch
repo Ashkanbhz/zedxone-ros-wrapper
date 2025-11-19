@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<launch>
+  
+  <!-- Arguments: Allow users to override settings when launching -->
+  <arg name="camera_name"   default="zedxone" />
+  <arg name="camera_model"  default="GS" />
+  <arg name="camera_index"  default="0" />
+  
+  <!-- Start the ZED X One Node -->
+  <node name="$(arg camera_name)_node" 
+        pkg="zedxone_ros_wrapper" 
+        type="zedxone_node" 
+        output="screen">
+    
+    <!-- Load configuration from YAML file -->
+    <rosparam command="load" file="$(find zedxone_ros_wrapper)/config/zedxone.yaml" />
+    
+    <!-- Override YAML settings with launch arguments (if provided) -->
+    <param name="general/camera_name"  value="$(arg camera_name)" />
+    <param name="general/camera_model" value="$(arg camera_model)" />
+    <param name="general/camera_index" value="$(arg camera_index)" />
+    
+  </node>
+
+</launch>
