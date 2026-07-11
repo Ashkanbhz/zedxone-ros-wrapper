@@ -30,7 +30,7 @@ sudo apt-get install ros-noetic-image-transport ros-noetic-camera-info-manager
 
 ```bash
 cd ~/catkin_ws/src
-git clone https://github.com/YOUR_USERNAME/zedxone_ros_wrapper.git
+git clone https://github.com/Ashkanbhz/zedxone_ros_wrapper.git
 cd ~/catkin_ws
 catkin_make
 source devel/setup.bash
